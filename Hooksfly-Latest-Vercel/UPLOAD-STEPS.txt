@@ -1,23 +1,20 @@
-HOOKSFLY — LET'S TALK UPDATE
+HOOKSFLY — TWO BUTTONS + INDIAN AVATARS UPDATE
 
-Based on current GitHub main commit a06ec12 (the merged services update).
-
-THIS ZIP CONTAINS ONLY REPLACEMENT FILES — it is not the complete project.
-There is no extra Hooksfly-Latest-Vercel parent folder inside this ZIP.
+This is a cumulative replacement-file package: it includes the previous Let's Talk/contact/stats/community updates. You do not need to upload the older update ZIP as well.
 
 1. Extract this ZIP.
-2. On GitHub create/select a new update branch, then open the OUTER existing Hooksfly-Latest-Vercel folder (where index.html currently lives).
-3. Add file > Upload files. Upload index.html, app.js, blueprint.css and the tests folder from this ZIP. Existing files are replaced in place. Do not upload the ZIP itself or create an extra parent folder.
-4. Commit on the update branch and open the Vercel Preview.
-5. Verify Let's Talk in the hero/footer/About, popup close/Escape, phone link on your phone, new community links, 12+ / 180+ stats, services position and comparison table.
-6. When Preview is correct, merge the update branch into your production branch.
+2. In GitHub select your update branch and open the OUTER Hooksfly-Latest-Vercel folder, where index.html lives.
+3. Add file > Upload files. Upload index.html, app.js, blueprint.css, assets/ and tests/ from this ZIP. Upload the CONTENTS, not a parent folder or the ZIP itself. Existing asset files are retained; this adds one new image under assets/.
+4. Commit to the update branch. Check the Vercel Preview before merging into your production branch.
 
-The contact popup has no input fields. Tapping 9870234057 uses tel:+919870234057. A phone should offer its dialer; a desktop may offer an installed calling app. No call is placed automatically. Calls/WhatsApp links were not actually activated during preparation.
+Changes:
+- The large Website/Conversion Design panel and approach graphic are removed.
+- WHAT HOOKSFLY BUILDS, the Growth heading and description remain unchanged.
+- Two compact Creative and Website buttons replace the panel. A blue layer rises from the bottom on hover, keyboard focus or press; text turns white. Reduced-motion preference is respected.
+- Both buttons open the existing Let's Talk to Sumit popup; the phone link is +91 9870234057.
+- Header avatars use a newly generated strip of four fictional Indian professional portraits. The image alt text identifies the portraits as AI-generated illustrations.
+- All preceding requested edits remain: no video showcase, 12+ team members / 180+ clients, no Ad Spend card, no ROAS comparison row, updated WhatsApp group and call-only popup.
 
-The frontend no longer loads leads.js or video-loading.js and makes no enquiry API/Turnstile requests. This contact-only flow does not require new Google Sheets, Redis or Turnstile settings. Existing secured backend files/settings are left in place; historic leads are not deleted. Existing media files may remain in the repo, but this page no longer references or plays them.
+Validation: 6 automated tests pass; HTML asset and anchor checks pass. A real browser executable was unavailable here, so verify the hover effect, small-screen layout and mobile calling app in Preview. No phone call or WhatsApp action was initiated during preparation.
 
-The complete video showcase and its heading/tagline are removed. The screenshot's Creative detail card and its tab are removed; the Website detail card remains visible under the Growth heading, immediately after the hero/stats. Creative service references elsewhere are retained.
-
-Validation: all 6 npm tests passed, JavaScript syntax and HTML asset/anchor checks passed. Real browser rendering could not be tested because the browser binary was unavailable and its download was blocked. Check mobile and desktop Preview before going live.
-
-Nothing was pushed to GitHub or deployed by the assistant.
+Nothing was pushed to GitHub or deployed by the assistant. Existing secured backend files, provider settings and historical enquiries are not modified by this package.

@@ -1,0 +1,20 @@
+HOOKSFLY — TWO BUTTONS + INDIAN AVATARS UPDATE
+
+This is a cumulative replacement-file package: it includes the previous Let's Talk/contact/stats/community updates. You do not need to upload the older update ZIP as well.
+
+1. Extract this ZIP.
+2. In GitHub select your update branch and open the OUTER Hooksfly-Latest-Vercel folder, where index.html lives.
+3. Add file > Upload files. Upload index.html, app.js, blueprint.css, assets/ and tests/ from this ZIP. Upload the CONTENTS, not a parent folder or the ZIP itself. Existing asset files are retained; this adds one new image under assets/.
+4. Commit to the update branch. Check the Vercel Preview before merging into your production branch.
+
+Changes:
+- The large Website/Conversion Design panel and approach graphic are removed.
+- WHAT HOOKSFLY BUILDS, the Growth heading and description remain unchanged.
+- Two compact Creative and Website buttons replace the panel. A blue layer rises from the bottom on hover, keyboard focus or press; text turns white. Reduced-motion preference is respected.
+- Both buttons open the existing Let's Talk to Sumit popup; the phone link is +91 9870234057.
+- Header avatars use a newly generated strip of four fictional Indian professional portraits. The image alt text identifies the portraits as AI-generated illustrations.
+- All preceding requested edits remain: no video showcase, 12+ team members / 180+ clients, no Ad Spend card, no ROAS comparison row, updated WhatsApp group and call-only popup.
+
+Validation: 6 automated tests pass; HTML asset and anchor checks pass. A real browser executable was unavailable here, so verify the hover effect, small-screen layout and mobile calling app in Preview. No phone call or WhatsApp action was initiated during preparation.
+
+Nothing was pushed to GitHub or deployed by the assistant. Existing secured backend files, provider settings and historical enquiries are not modified by this package.

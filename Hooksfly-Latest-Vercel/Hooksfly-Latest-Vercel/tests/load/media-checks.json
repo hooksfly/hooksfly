@@ -1,0 +1,156 @@
+[
+  {
+    "file": "assets/media/v1.20c812b14a80.mp4",
+    "duration": "26.900000",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v10.1d0142399cd3.mp4",
+    "duration": "29.419002",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v11.3585db6fe902.mp4",
+    "duration": "19.100000",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v2.7f167d97870a.mp4",
+    "duration": "35.900000",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v3.83d39eea8865.mp4",
+    "duration": "35.100000",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v4.e25081f2d75d.mp4",
+    "duration": "43.266667",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v5.dd522250cd27.mp4",
+    "duration": "43.966667",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v6.aeea07964b81.mp4",
+    "duration": "21.900000",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v7.aa0750b5aad2.mp4",
+    "duration": "35.066667",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v8.af88708f65e5.mp4",
+    "duration": "78.715011",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  },
+  {
+    "file": "assets/media/v9.523c4e3f92e6.mp4",
+    "duration": "62.902993",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 360,
+        "height": 658
+      },
+      {
+        "codec_type": "audio"
+      }
+    ]
+  }
+]

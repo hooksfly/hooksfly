@@ -1,0 +1,8 @@
+Services update: Creative + Website only.
+
+1. Replace the website files with the contents of this folder. Keep your existing Vercel environment variables.
+2. Update the Apps Script receiver using integrations/Hooksfly-Google-Sheets.gs (the text copy has identical contents). Publish a new version of the existing secure deployment to retain its URL.
+3. Test Creative, Website and both selected together in Preview; verify that the enquiry is saved.
+4. If you have not activated the previous security setup, follow SECURITY-SETUP.md before deploying this package to production.
+
+Existing saved enquiries are not deleted. This package has not been deployed or pushed to GitHub.

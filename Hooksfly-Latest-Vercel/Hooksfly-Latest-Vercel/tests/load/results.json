@@ -1,0 +1,42 @@
+{
+  "environment": "Local Node HTTP fixture; Redis, Turnstile and Google responses mocked without network latency. Not production capacity.",
+  "stages": [
+    {
+      "users": 1,
+      "requests": 4,
+      "p95Ms": 8.36,
+      "maxMs": 8.36,
+      "failures": 0
+    },
+    {
+      "users": 10,
+      "requests": 40,
+      "p95Ms": 9.82,
+      "maxMs": 11,
+      "failures": 0
+    },
+    {
+      "users": 25,
+      "requests": 100,
+      "p95Ms": 27.8,
+      "maxMs": 28.57,
+      "failures": 0
+    },
+    {
+      "users": 50,
+      "requests": 200,
+      "p95Ms": 21.39,
+      "maxMs": 23.57,
+      "failures": 0
+    },
+    {
+      "users": 100,
+      "requests": 400,
+      "p95Ms": 59.39,
+      "maxMs": 118.34,
+      "failures": 0
+    }
+  ],
+  "savedMockRows": 186,
+  "passed": true
+}

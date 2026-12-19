@@ -172,7 +172,7 @@
 .hero-preview-card{min-width:0;margin:0;background:#fff;border:1px solid #dce3ef;border-radius:12px;overflow:hidden;box-shadow:0 12px 28px #142b5010;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
 .hero-preview-card:nth-child(odd){transform:translateY(9px)}
 .hero-preview-card:nth-child(even){transform:translateY(-9px)}
-.hero-preview-card:has(a:hover),.hero-preview-card:focus-within{border-color:#9db5ec;box-shadow:0 16px 34px #144dd51b;transform:translateY(-4px)}
+.hero-preview-card:hover,.hero-preview-card:focus-within{border-color:#9db5ec;box-shadow:0 16px 34px #144dd51b;transform:translateY(-4px)}
 .hero-preview-card .browser-strip{height:23px;padding-inline:9px;gap:4px}
 .hero-preview-card .browser-strip i{width:4px;height:4px}
 .hero-preview-card .browser-strip>span{font-size:9px}
@@ -193,7 +193,7 @@
 .template-reel{overflow:hidden}
 .template-reel .web-heading{margin-bottom:24px}
 .template-reel-viewport{max-width:1600px;margin-inline:auto;overflow:hidden;padding:18px 0 26px;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent)}
-.template-reel-track{display:flex;width:max-content;animation:template-reel-right 38s linear infinite;will-change:transform}
+.template-reel-track{display:flex;width:max-content;animation:template-reel-right 58s linear infinite;will-change:transform}
 .template-reel-group{display:flex;flex:0 0 auto;gap:24px;padding-right:24px}
 .template-reel-card{flex:0 0 clamp(260px,40vw,420px);width:clamp(260px,40vw,420px);margin:0;border:1px solid #dde4f1;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 25px #142b500b}
 .template-reel-image{display:block;aspect-ratio:16/9;overflow:hidden;background:#eef2f8}
@@ -210,3 +210,7 @@
 @keyframes template-reel-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(max-width:520px){.template-reel-group{gap:16px;padding-right:16px}.template-reel-card figcaption{padding:15px;align-items:flex-start;flex-direction:column;gap:5px}.reel-controls{align-items:flex-start;gap:14px}.web-page .reel-controls p{font-size:13px;max-width:190px}.reel-toggle{font-size:13px;padding:10px 12px}}
 @media(prefers-reduced-motion:reduce){.template-reel-viewport{overflow-x:auto;mask-image:none;padding-inline:16px}.template-reel-track{animation:none!important;transform:none;will-change:auto}.template-reel-group{padding-right:0}.template-reel-card[aria-hidden="true"],.template-reel-clones{display:none}}
+
+/* Template screenshots are display-only; no navigation on click or tap. */
+.hero-preview-shot,.template-reel-image{cursor:default}
+.hero-preview-shot:hover img{transform:none}

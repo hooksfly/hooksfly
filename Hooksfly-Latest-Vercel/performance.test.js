@@ -8,7 +8,7 @@ const { createHash } = require('node:crypto');
 test('homepage has the call link, updated community and proof cards without retired media or form requests', () => {
   const html = fs.readFileSync('index.html', 'utf8');
   assert.match(html, /href="tel:\+919870234057"/);
-  assert.equal((html.match(/chat\.whatsapp\.com\/Lug47NfJEgwKrgGl2OYqDr\?s=cl&amp;p=a&amp;iam=2/g) || []).length, 2);
+  assert.equal((html.match(/chat\.whatsapp\.com\/Lug47NfJEgwKrgGl2OYqDr\?s=cl&amp;p=a&amp;iam=2/g) || []).length, 1);
   assert.match(html, /<strong>12\+<\/strong><span>Team Members<\/span>/);
   assert.match(html, /<strong>180\+<\/strong><span>Clients<\/span>/);
   for (const retired of [/Book a Call/, /<video\b/, /<form\b/, /<input\b/, /video-showcase/, /Strategy built around ROAS/, /₹12 Cr\+/, /id="ads"/, /data-tab=/]) assert.doesNotMatch(html, retired);

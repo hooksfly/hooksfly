@@ -1,0 +1,79 @@
+[
+  {
+    "source": "assets/videos/v1.mp4",
+    "video": "assets/media/v1.20c812b14a80.mp4",
+    "poster": "assets/media/v1.c900e7f7763a.jpg",
+    "before": 1301448,
+    "after": 1301448
+  },
+  {
+    "source": "assets/videos/v10.mp4",
+    "video": "assets/media/v10.1d0142399cd3.mp4",
+    "poster": "assets/media/v10.968a2347e0d3.jpg",
+    "before": 2413877,
+    "after": 2044393
+  },
+  {
+    "source": "assets/videos/v11.MP4",
+    "video": "assets/media/v11.3585db6fe902.mp4",
+    "poster": "assets/media/v11.20e30858f578.jpg",
+    "before": 7243229,
+    "after": 4137417
+  },
+  {
+    "source": "assets/videos/v2.mp4",
+    "video": "assets/media/v2.7f167d97870a.mp4",
+    "poster": "assets/media/v2.8b622c2e8436.jpg",
+    "before": 1854802,
+    "after": 1854802
+  },
+  {
+    "source": "assets/videos/v3.mp4",
+    "video": "assets/media/v3.83d39eea8865.mp4",
+    "poster": "assets/media/v3.673e78587df1.jpg",
+    "before": 2328902,
+    "after": 2328902
+  },
+  {
+    "source": "assets/videos/v4.mp4",
+    "video": "assets/media/v4.e25081f2d75d.mp4",
+    "poster": "assets/media/v4.fe527d8130dd.jpg",
+    "before": 1748517,
+    "after": 1748517
+  },
+  {
+    "source": "assets/videos/v5.mp4",
+    "video": "assets/media/v5.dd522250cd27.mp4",
+    "poster": "assets/media/v5.f00000bae344.jpg",
+    "before": 1937438,
+    "after": 1937438
+  },
+  {
+    "source": "assets/videos/v6.mp4",
+    "video": "assets/media/v6.aeea07964b81.mp4",
+    "poster": "assets/media/v6.fec6c210ef50.jpg",
+    "before": 1179935,
+    "after": 1041088
+  },
+  {
+    "source": "assets/videos/v7.mp4",
+    "video": "assets/media/v7.aa0750b5aad2.mp4",
+    "poster": "assets/media/v7.5d455488ebd8.jpg",
+    "before": 1912738,
+    "after": 1731076
+  },
+  {
+    "source": "assets/videos/v8.mp4",
+    "video": "assets/media/v8.af88708f65e5.mp4",
+    "poster": "assets/media/v8.52b852ec3fde.jpg",
+    "before": 6149693,
+    "after": 5089833
+  },
+  {
+    "source": "assets/videos/v9.mp4",
+    "video": "assets/media/v9.523c4e3f92e6.mp4",
+    "poster": "assets/media/v9.ddfc6de06f31.jpg",
+    "before": 5739090,
+    "after": 4757051
+  }
+]

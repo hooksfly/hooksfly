@@ -6,7 +6,7 @@
 const SHEET_NAME = 'Hooksfly Leads';
 const HEADERS = ['Submitted at','Full name','Phone','Email','Creatives per month','Services you need','Source','Submission ID','Consent'];
 const VOLUMES = ['50+','100+','150+','200+'];
-const SERVICES = ['Creative','Website','FB Ads'];
+const SERVICES = ['Creative','Website'];
 
 function book_() {
   const id = PropertiesService.getScriptProperties().getProperty('HOOKSFLY_SHEET_ID');
@@ -68,21 +68,36 @@ function doPost(e) {
   let id = '', lock;
   try {
     const raw = e && e.postData && e.postData.contents;
-    if (!raw || raw.length>5000) return json_({ok:false});
-    const p = JSON.parse(raw);
-    id = String(p.requestId || '');
+    if (!raw || raw.length > 10000) return json_({ok:false});
+    const envelope = JSON.parse(raw);
+    const secret = PropertiesService.getScriptProperties().getProperty('LEAD_SIGNING_SECRET');
+    if (!secret || secret.length < 64 || typeof envelope.payload !== 'string' ||
+        typeof envelope.timestamp !== 'string' || !/^\d{13}$/.test(envelope.timestamp) ||
+        Math.abs(Date.now() - Number(envelope.timestamp)) > 120000 ||
+        typeof envelope.signature !== 'string' || !/^[a-f0-9]{64}$/.test(envelope.signature)) return json_({ok:false});
+    const expected = Utilities.computeHmacSha256Signature(envelope.timestamp + '.' + envelope.payload, secret, Utilities.Charset.UTF_8)
+      .map(b => ('0' + (b & 255).toString(16)).slice(-2)).join('');
+    let difference = 0;
+    for (let i=0; i<64; i++) difference |= expected.charCodeAt(i) ^ envelope.signature.charCodeAt(i);
+    if (difference !== 0) return json_({ok:false});
+    const p = JSON.parse(envelope.payload);
+    if (!p || typeof p !== 'object' || Array.isArray(p) ||
+        Object.keys(p).some(k => !['name','phone','email','volume','website','consent','services','requestId'].includes(k)) ||
+        ['name','phone','email','volume','website','requestId'].some(k => typeof p[k] !== 'string')) return json_({ok:false});
+    id = p.requestId;
     if (!validId_(id)) return json_({ok:false});
     const name = String(p.name || '').trim(), phone = String(p.phone || '').trim(), email = String(p.email || '').trim();
     const volume = String(p.volume || '');
     const services = Array.isArray(p.services) ? [...new Set(p.services)] : [];
     const digits = phone.replace(/\D/g,'');
-    if (!name || name.length>80 || phone.length>20 || digits.length<10 || digits.length>15 ||
+    if (!name || name.length>80 || /[\u0000-\u001f\u007f]/.test(name) || phone.length>20 || !/^\+?[0-9 ()-]+$/.test(phone) || digits.length<10 || digits.length>15 ||
         email.length>150 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
-        !VOLUMES.includes(volume) || !services.length || services.some(s=>!SERVICES.includes(s)) ||
+        !VOLUMES.includes(volume) || !Array.isArray(p.services) || p.services.length>2 || !services.length || services.some(s=>typeof s !== 'string' || !SERVICES.includes(s)) ||
         p.website || p.consent!==true) {
       CacheService.getScriptCache().put('lead:'+id,'error',600);
       return json_({ok:false});
     }
+    if (CacheService.getScriptCache().get('lead:'+id) === 'saved') return json_({ok:true,requestId:id});
     lock = LockService.getScriptLock();
     lock.waitLock(20000);
     const sheet = sheet_();
@@ -95,21 +110,14 @@ function doPost(e) {
       SpreadsheetApp.flush();
     }
     CacheService.getScriptCache().put('lead:'+id,'saved',21600);
-    return json_({ok:true});
+    return json_({ok:true,requestId:id});
   } catch(error) {
     console.error(String(error));
     if (validId_(id)) { try { CacheService.getScriptCache().put('lead:'+id,'error',600); } catch(_) {} }
     return json_({ok:false});
   } finally { if (lock && lock.hasLock()) lock.releaseLock(); }
 }
-function doGet(e) {
-  const p = e && e.parameter || {}, id = String(p.requestId || ''), callback = String(p.callback || '');
-  if (p.action!=='status' || !validId_(id) || !/^hooksflyStatus_[a-f0-9]{32}$/.test(callback)) return json_({ok:false});
-  let state = 'pending';
-  try {
-    state = CacheService.getScriptCache().get('lead:'+id) || 'pending';
-    if (state!=='saved' && exists_(book_().getSheetByName(SHEET_NAME),id)) state='saved';
-  } catch(error) { console.error(String(error)); state='error'; }
-  return ContentService.createTextOutput(callback+'('+JSON.stringify({state:state})+');').setMimeType(ContentService.MimeType.JAVASCRIPT);
+// Public receipt lookups and JSONP are disabled. Signed POST returns the receipt.
+function doGet() {
+  return json_({ok:false});
 }
-

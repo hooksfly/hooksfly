@@ -1,0 +1,12 @@
+{
+  "name": "hooksfly-website",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:load": "node tests/load/local-load.cjs"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

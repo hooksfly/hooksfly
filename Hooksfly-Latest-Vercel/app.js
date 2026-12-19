@@ -19,8 +19,7 @@ if(reel){
     copy.querySelector('video').tabIndex=-1;
     track.append(copy);
   });
-  const visibility=new IntersectionObserver(entries=>entries.forEach(entry=>{const video=entry.target;if(entry.isIntersecting&&!document.hidden)video.play().catch(()=>{});else video.pause();}),{root:reel,threshold:.15});
-  track.querySelectorAll('video').forEach(video=>{video.controls=true;visibility.observe(video);});
+  observeCreativeVideos(reel, track);
   const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
   let period=0,position=0,lastTime=0,pausedUntil=0,manualPause=reduceMotion.matches;
   let pointer=null,startX=0,startScroll=0,dragged=false,touching=false,hovered=false;
@@ -67,7 +66,17 @@ if(reel){
   reel.addEventListener('focusin',pause);
   new ResizeObserver(measure).observe(reel);
   measure();
+  let animationId=null,reelOnscreen=false;
+  const schedule=()=>{
+    if(!document.hidden && reelOnscreen && animationId===null)animationId=requestAnimationFrame(move);
+  };
+  const stopAnimation=()=>{
+    if(animationId!==null)cancelAnimationFrame(animationId);
+    animationId=null;lastTime=0;
+  };
   const move=time=>{
+    animationId=null;
+    if(document.hidden || !reelOnscreen)return;
     const elapsed=lastTime?Math.min(time-lastTime,50):0;lastTime=time;
     const interacting=pointer!==null||touching||hovered||reel.contains(document.activeElement);
     if(interacting||manualPause||time<pausedUntil||document.hidden){position=reel.scrollLeft;}
@@ -76,9 +85,17 @@ if(reel){
       position=normalize(position-28*elapsed/1000);
       reel.scrollLeft=position;
     }
-    requestAnimationFrame(move);
+    schedule();
   };
-  requestAnimationFrame(move);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(entries=>{
+      reelOnscreen=entries.some(entry=>entry.isIntersecting);
+      if(reelOnscreen)schedule();else stopAnimation();
+    }).observe(reel);
+  }else{reelOnscreen=true;schedule();}
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden)stopAnimation();else schedule();
+  });
 }
 document.querySelectorAll('input').forEach(input=>input.addEventListener('input',()=>input.setCustomValidity('')));
 attachLeadForm(document.getElementById('leadForm'));

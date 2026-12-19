@@ -1,0 +1,16 @@
+HOOKSFLY — FOUR HERO PREVIEWS + TWO REEL PREVIEWS
+
+Extract this ZIP first. On your current website-page-update branch open the OUTER Hooksfly-Latest-Vercel folder (where website.html lives). Add file > Upload files. Upload website.html, website.css, website.js, assets/ and tests/ from this ZIP. Do not upload the ZIP itself or create an extra parent folder. Commit to the update branch and check Vercel Preview.
+
+The assets/website-showcase folder contains all 6 images. Upload all 6; keep your existing assets.
+
+Hero: Aura Botanica, Vertex Digital, Atelier Arche, Terra & Brew.
+Reel below: Kult Archive and NexisFlow. The reel repeats these 2 designs for a seamless left-to-right loop. Repeated copies are hidden from assistive technology and do not represent additional designs.
+
+Your requested heading and description are retained verbatim above the reel, including the words Explore four. Four refers to the hero selection; the reel adds the other two supplied concepts.
+
+Hover pauses the reel. Pause/Play and keyboard focus also stop motion. Reduced-motion users see a static horizontal list instead. Each preview opens its full-size image in a new tab. No third-party carousel library is needed.
+
+Earlier page fixes remain: embedded platform logos, pricing-card water effect, and no Explore this concept links in the case studies.
+
+9 automated tests passed, including pause/reduced-motion/visibility behavior. All local links and six images verified. Actual desktop/mobile animation must be checked in Vercel Preview. Nothing was pushed or deployed by the assistant.

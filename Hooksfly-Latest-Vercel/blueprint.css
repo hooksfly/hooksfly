@@ -308,3 +308,6 @@ footer .copyright{margin-top:0}
 .service-choice:focus-visible{outline:3px solid #a9c0fa;outline-offset:4px}
 @media(max-width:520px){.service-actions{gap:12px}.service-choice{min-width:0;flex:1 1 130px;padding:14px 18px}}
 @media(prefers-reduced-motion:reduce){.service-choice,.service-choice::before{transition:none}}
+
+/* Service links share the same button layout and hover treatment. */
+a.service-choice{display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none}

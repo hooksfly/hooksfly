@@ -1,20 +1,36 @@
-HOOKSFLY — TWO BUTTONS + INDIAN AVATARS UPDATE
+HOOKSFLY — WEBSITE SERVICES PAGE UPDATE
 
-This is a cumulative replacement-file package: it includes the previous Let's Talk/contact/stats/community updates. You do not need to upload the older update ZIP as well.
+This replacement-file package includes all preceding homepage changes, plus the new Website page. It is NOT the entire repository. Keep your existing files and folders; upload these files in place.
 
-1. Extract this ZIP.
-2. In GitHub select your update branch and open the OUTER Hooksfly-Latest-Vercel folder, where index.html lives.
-3. Add file > Upload files. Upload index.html, app.js, blueprint.css, assets/ and tests/ from this ZIP. Upload the CONTENTS, not a parent folder or the ZIP itself. Existing asset files are retained; this adds one new image under assets/.
-4. Commit to the update branch. Check the Vercel Preview before merging into your production branch.
+UPLOAD WITHOUT VS CODE
+1. Extract this ZIP with Extract All.
+2. In GitHub select your current update branch (or create a new branch from main if the previous branch has already been merged).
+3. Open the OUTER Hooksfly-Latest-Vercel folder, where index.html lives.
+4. Add file > Upload files. Upload ALL CONTENTS of this extracted ZIP: index.html, app.js, blueprint.css, website.html, website.css, website.js, assets/, templates/ and tests/.
+5. Do not upload the ZIP or an extra parent folder. GitHub should merge the uploaded assets and tests into their existing folders, leaving other files intact.
+6. Commit to the update branch and open its Vercel Preview. Click Website on the homepage and in the footer. Check the new page, all filters, 4 template previews, FAQ and call buttons on mobile and desktop.
+7. Merge into your production branch when the Preview is correct.
 
-Changes:
-- The large Website/Conversion Design panel and approach graphic are removed.
-- WHAT HOOKSFLY BUILDS, the Growth heading and description remain unchanged.
-- Two compact Creative and Website buttons replace the panel. A blue layer rises from the bottom on hover, keyboard focus or press; text turns white. Reduced-motion preference is respected.
-- Both buttons open the existing Let's Talk to Sumit popup; the phone link is +91 9870234057.
-- Header avatars use a newly generated strip of four fictional Indian professional portraits. The image alt text identifies the portraits as AI-generated illustrations.
-- All preceding requested edits remain: no video showcase, 12+ team members / 180+ clients, no Ad Spend card, no ROAS comparison row, updated WhatsApp group and call-only popup.
+WHAT IS INCLUDED
+- Website button is now a real link to website.html, opening in the same browser tab.
+- Website footer link also opens the new page. Creative still opens the Sumit contact popup.
+- A page matching HooksFly's Cabin typography, white/navy surfaces, blue-purple accents and contact flow.
+- Shopify and WordPress platform details with locally stored official logos.
+- Portfolio with four concept templates, platform filters and separate working preview pages.
+- Two concept case studies, three quote-based pricing options, a reviews/reference section, FAQs and contact buttons.
+- Existing footer changes, On time delivery, 12+/180+ stats, the WhatsApp header link and Sumit phone link are preserved.
+- The avatar image is included again under assets/ so the header does not rely on the previously missed upload.
 
-Validation: 6 automated tests pass; HTML asset and anchor checks pass. A real browser executable was unavailable here, so verify the hover effect, small-screen layout and mobile calling app in Preview. No phone call or WhatsApp action was initiated during preparation.
+CONTENT THAT NEEDS YOUR REAL BUSINESS DETAILS
+The four template names/designs and both case studies are explicitly illustrative concepts, not claimed completed client work. No customer quotes, ratings or results have been invented. The Reviews section lets visitors request approved client references. All prices say Custom quote because actual prices were not supplied.
+To publish real case studies, portfolio projects, reviews or fixed prices, replace the relevant content in website.html with approved project/client details and your agreed rates.
 
-Nothing was pushed to GitHub or deployed by the assistant. Existing secured backend files, provider settings and historical enquiries are not modified by this package.
+PLATFORM LOGOS
+Shopify: https://www.shopify.com/brand-assets
+WordPress: https://wordpress.org/about/logos/
+Assets are included locally for reliability. Their appearance identifies the platforms; it does not claim a partnership or certification.
+
+VERIFICATION
+8 automated tests passed, including Website navigation, portfolio filters and existing contact/security regression tests. All local assets and links across 6 HTML pages were checked. No new npm dependency, API setting or environment variable is required for this frontend page.
+Actual browser rendering and phone handoff need Preview verification; managed browser QA was unavailable in the preparation environment. No phone calls or external actions were triggered.
+Nothing was pushed to GitHub or deployed by the assistant.

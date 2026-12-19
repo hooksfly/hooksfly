@@ -16,7 +16,7 @@ test('homepage has the call link, updated community and proof cards without reti
   assert.doesNotMatch(html, /class="tab-panel/);
   assert.equal((html.match(/class="service-choice"/g) || []).length, 2);
   assert.match(html, /id="creative"[^>]*data-enquire/);
-  assert.match(html, /id="web"[^>]*data-enquire/);
+  assert.match(html, /<a[^>]*id="web"[^>]*href="website\.html"/);
   assert.match(html, /Four AI-generated illustrative Indian professional portraits/);
   assert.doesNotMatch(html, /assets\/form-ai-avatars\.png/);
   assert.doesNotMatch(html, /<script[^>]+(?:leads|video-loading)\.js/);

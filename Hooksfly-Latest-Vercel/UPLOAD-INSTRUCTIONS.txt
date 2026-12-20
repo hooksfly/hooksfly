@@ -7,6 +7,8 @@ Upload website.html and website.css in place. Also upload the included tests/ fo
 No image upload, backend change or environment setting is needed. Existing six screenshot files stay under their verified assets/ paths.
 
 CHANGES
+- Removed the whole block below pricing cards: care plan, advance/revision/hosting/handover terms and its pricing footnote.
+- Header portraits now use four circular CSS windows without the white rectangle. Existing avatar asset is reused; no image upload needed.
 - Entire website services page now uses a consistent HooksFly navy, blue and purple dark theme, including header, hero, reel, final CTA, footer and dialogs. Homepage styles are unchanged.
 - Bottom questions / FAQ section removed.
 - The entire Two platforms / One focus section is removed.

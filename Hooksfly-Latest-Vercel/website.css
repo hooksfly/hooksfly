@@ -323,3 +323,13 @@
 .web-page dialog .close{background:#213454;color:#f3f6ff}
 .web-page dialog .eyebrow{color:#b6a1ff}
 @media(max-width:480px){.web-page .platform-signatures{gap:12px}.web-page .platform-signatures img{max-width:110px;padding:6px 8px}}
+
+/* Circular sprite windows remove the avatar strip's white rectangle. */
+.web-page .client-avatar-strip{display:flex;align-items:center;padding:0;background:transparent}
+.web-page .client-avatar-crop{display:block;flex:0 0 32px;width:32px;height:32px;border-radius:50%;background-image:url("assets/indian-client-avatars.png");background-repeat:no-repeat;background-size:116px auto;background-position:-1.5px -2.3px;box-shadow:0 0 0 2px #0c1629}
+.web-page .client-avatar-crop+.client-avatar-crop{margin-left:-5px}
+.web-page .client-avatar-crop:nth-child(2){background-position:-28.6px -2.3px}
+.web-page .client-avatar-crop:nth-child(3){background-position:-55.8px -2.3px}
+.web-page .client-avatar-crop:nth-child(4){background-position:-83px -2.3px}
+.web-page .client-count{border-color:#0c1629}
+@media(max-width:380px){.web-page .client-avatar-crop{flex-basis:27px;width:27px;height:27px;background-size:97.875px auto;background-position:-1.27px -1.94px}.web-page .client-avatar-crop:nth-child(2){background-position:-24.13px -1.94px}.web-page .client-avatar-crop:nth-child(3){background-position:-47.08px -1.94px}.web-page .client-avatar-crop:nth-child(4){background-position:-70.03px -1.94px}}

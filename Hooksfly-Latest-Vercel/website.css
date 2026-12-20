@@ -449,3 +449,24 @@
 @media(max-width:1000px){.web-page :is(.web-hero,.creative-hero) h1{font-size:45px}.web-page :is(.web-hero,.creative-hero){gap:30px}}
 @media(max-width:760px){.web-page :is(.web-hero,.creative-hero){grid-template-columns:1fr;padding-block:34px 38px;gap:32px}.web-page :is(.web-hero,.creative-hero) h1{font-size:clamp(38px,7.5vw,54px);max-width:650px}.web-page .creative-hero-videos{justify-self:center;width:min(470px,100%)}}
 @media(max-width:480px){.web-page :is(.web-hero,.creative-hero) h1{font-size:39px;letter-spacing:-.8px}}
+
+/* Case-study layout follows the supplied reference on both pages. */
+.web-page .screenshot-cases .ref-heading{margin-bottom:34px}
+.case-section-number{display:grid;place-items:center;width:27px;height:27px;border-radius:7px;background:#0a2b50;color:#f3f6ff;font-size:13px;font-weight:700;margin-bottom:16px}
+.web-page .screenshot-case{padding:26px;display:flex;flex-direction:column;border-radius:20px;background:#090f1f}
+.web-page .screenshot-case .ref-card-topline{margin-bottom:17px;align-items:flex-start;gap:8px}
+.web-page .screenshot-case h3{font-size:20px;line-height:1.3;margin:0 0 20px;min-height:0}
+.screenshot-result{min-height:100px;margin-bottom:16px}
+.web-page .screenshot-case .ref-result{min-height:0;font-size:clamp(32px,3.4vw,43px);line-height:1.04}
+.web-page .screenshot-case .ref-result-caption{font-size:13px;line-height:1.45;margin:4px 0 0}
+.web-page .screenshot-case .ref-case-copy h4{font-size:13px;margin-bottom:4px}
+.web-page .screenshot-case .ref-case-copy p{font-size:15px;line-height:1.55;margin-bottom:16px}
+.web-page .screenshot-case .ref-comparison{margin-top:18px}
+.web-page .screenshot-case .ref-sample{font-size:9px!important;padding:2px 5px}
+.package-offer{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:0 0 8px;min-height:23px}
+.package-offer del{font-size:17px;color:#b7c4dc;text-decoration-thickness:1.5px}
+.package-offer>span{font-size:11px;font-weight:600;line-height:1.4;color:#b7d3ff;border:1px solid #3d639a;border-radius:999px;padding:3px 7px;background:#16355b}
+.price-card:is(:hover,:focus-within) .package-offer del{color:#e6edff}
+.price-card:is(:hover,:focus-within) .package-offer>span{color:#fff;background:#ffffff1a;border-color:#ffffff66}
+@media(max-width:1120px){.web-page .screenshot-case{padding:23px}.web-page .screenshot-case .ref-result{font-size:35px}}
+@media(max-width:560px){.web-page .screenshot-case{padding:25px}.web-page .screenshot-case .ref-result{font-size:40px}.screenshot-result{min-height:0;margin-bottom:22px}.web-page .screenshot-cases .ref-heading{margin-bottom:26px}}

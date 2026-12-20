@@ -1,36 +1,37 @@
-HOOKSFLY — WEBSITES + CREATIVES UPDATE
+HOOKSFLY — LATEST WEBSITES + CREATIVES UPDATE
 
-1. Extract this ZIP on your computer.
-2. GitHub: choose lets-talk-update (or your current preview branch).
-3. Open the OUTER Hooksfly-Latest-Vercel folder where website.html and index.html already live.
-4. Upload these FOUR files directly inside that folder:
-   website.html
-   website.css
-   creatives.html
-   creatives.js
-   Keep names exact. Do not upload the ZIP, a parent folder, or files named website (1).html.
-5. Commit to your preview branch. Open the latest Vercel Preview, then website.html.
-6. Test the Creatives / Websites switch at the top, video playback, contact popup and mobile layout before merging into main.
+Extract ZIP first. Select lets-talk-update (or your active preview branch) on GitHub. Open the OUTER Hooksfly-Latest-Vercel folder, where website.html lives. Upload and replace these FOUR files:
+website.html
+website.css
+creatives.html
+creatives.js
 
-No new assets folder or image upload is needed. Six AI portraits are embedded in website.css; eleven video thumbnails are embedded in creatives.html. The video players reuse your existing assets/videos/v1.mp4 through v10.mp4 and v11.MP4. Existing six website screenshots and header avatars remain at their current assets/ paths.
+Keep filenames exact, without (1) or (2). Do not upload the ZIP or an extra parent folder. Commit and check the newest Vercel Preview before merging into main. No new image upload or environment configuration is needed. Existing screenshot and video assets are reused; review portraits and video posters remain embedded.
 
-Optional: upload tests/website.test.js to your tests folder. Run node --test tests/website.test.js from the website root.
+LATEST CHANGES
+- Both case-study sections follow the supplied screenshot structure: category, title, gradient result, short caption, Problem, What we did, and Before/After bars.
+- Each of the three cards per page is visibly marked Sample. These figures and scenarios are illustrative, not verified HooksFly client results. Replace them with approved real data before describing them as real client work.
+- No unrelated brand names or copied third-party results remain.
 
-WHAT CHANGED
-- Creatives hero now shares the Website hero layout, font size, line height and responsive sizing while retaining three vertical video previews.
-- Both pages have tighter section spacing and smaller case-study, pricing and review cards.
-- Creatives final CTA exactly matches the Website final CTA, including wording, dark colours and Let’s Talk to Sumit button.
-- Creatives / Websites switch now sits at the right of Reviews in the existing navigation row on both pages, without taking a separate row. It navigates between pages.
-- Website case-study cards now use three original, clearly labelled example briefs: storefront redesign, focused landing page and service website. Each has a challenge and proposed build, with no borrowed company names or performance metrics.
-- New dark Creatives page follows your recording: three vertical hero previews, two side-by-side portfolio collections, three creative briefs, four pricing cards, a per-creative rate strip, six review cards and final contact CTA.
-- Creative package rates follow the supplied recording: Trial INR 6,999; Starter INR 15,000/month; Growth INR 32,000/month; Big INR 60,000/month. Single product creative INR 500; batch of 10 plus 5 statics INR 4,499. Scope and schedule must be confirmed before booking.
-- Six AI-generated fictional Indian portraits replace the review initials on BOTH pages. All review names, quotes, ratings and portraits remain clearly labelled as illustrative samples, not genuine client endorsements.
-- All eleven video samples autoplay muted and loop with native controls plus a visible speaker icon button (crossed speaker while muted, sound waves while audible). Unmuting one mutes other players without pausing them. Browsers that block autoplay receive a Play video fallback.
-- Existing dark theme, blue water-fill pricing hover, landing-page price INR 5,999, 4 hero website images, 6-image nonclickable reel, removed FAQ and removed below-website-pricing block are retained.
-- Homepage files, backend and environment settings are unchanged. The homepage can access Creatives via the service page switch; homepage buttons are not modified by this ZIP.
+WEBSITE PRICING
+Landing page: INR 8,000 for one landing page.
+Product page: INR 1,500 per additional product page on an existing configured store; store setup is separate.
+Shopify store: standard package INR 14,000 crossed out, offer INR 11,999; save INR 2,001. Includes 1 landing page + 3 product pages.
+WordPress website: standard package INR 18,000 crossed out, offer INR 15,000; save INR 3,000. Includes 1 landing page + 3 product pages.
+These package/reference prices are the rates you supplied. No prior-price history, offer expiry or countdown claim is added. Platform subscriptions, domain/hosting and paid apps/themes are separate from design scope unless agreed.
 
-CONTENT NOTE
-Website cards are illustrative proposals, not unnamed versions of other companies' projects. No third-party case-study metrics or brand names remain.
+RETAINED
+- Matching dark HooksFly navy/blue/purple theme.
+- Service switch beside Reviews in the existing navigation row.
+- Website and Creatives hero headings share font size and responsive layout; Creative hero retains three video previews.
+- Eleven videos autoplay muted and loop. Circular speaker icon toggles sound. Unmuting one mutes other videos without pausing them. A play fallback is provided when the browser blocks autoplay.
+- Four pricing cards keep water-fill hover and glow.
+- Six clearly labelled sample reviews with fictional AI Indian portraits on each page.
+- Website hero keeps four images and reel keeps all six unique designs, nonclickable.
+- Removed FAQ and below-website-pricing care/terms block remain removed.
+- Matching final CTA on both service pages and the existing Sumit phone popup.
 
 VALIDATION
-Six focused automated tests passed. JS syntax, unique HTML IDs, local anchors, image paths, all eleven video paths, source attribution, portrait coverage, pricing and stylesheet cache version checked. Browser rendering/playback could not be exercised in this environment because its browser binary is unavailable; check desktop/mobile Vercel Preview before merging. No GitHub push, merge or Vercel deployment was performed by the assistant.
+Seven automated checks passed, covering pricing, package contents, sample labels, comparison bars, portraits, sound toggle logic, muted autoplay, previous fixes, hero classes, shared final CTA, navigation and stylesheet cache versions. JavaScript syntax checked. Desktop/mobile rendering still needs Vercel Preview verification because no working browser binary is available here. No GitHub push or deployment performed.
+
+Optional: upload tests/website.test.js and run node --test tests/website.test.js from the website root.

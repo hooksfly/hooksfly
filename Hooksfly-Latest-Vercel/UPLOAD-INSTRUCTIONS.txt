@@ -1,0 +1,31 @@
+HOOKSFLY — CASE STUDIES, PRICING & REVIEWS UPDATE
+
+Extract this ZIP first. In GitHub select lets-talk-update (or your current website-preview branch), then open the OUTER Hooksfly-Latest-Vercel folder, where website.html lives.
+
+Upload website.html and website.css in place. Also upload the included tests/ folder to replace its website.test.js if you maintain the automated tests. Keep the filenames exact: website.html and website.css, without (1), (2), etc. Commit to the update branch and check the latest Vercel Preview before merging into main.
+
+No image upload, backend change or environment setting is needed. Existing six screenshot files stay under their verified assets/ paths.
+
+CHANGES
+- The entire Two platforms / One focus section is removed.
+- The A direction for your next website six-image reel now follows the hero, in the removed section's position.
+- 3 dark case-study cards match the supplied reference structure, including illustrative metrics and before/after bars.
+- 4 dark pricing cards with glow, the blue water-fill hover, a highlighted Shopify card, care-plan strip and project terms.
+- 6 dark sample-review cards with initials, stars and a clearly labelled sample aggregate rating.
+- Hero retains 4 images; the reel shows all 6. Images remain nonclickable and do not open a page. Existing logo fixes, contact popup and phone link are retained.
+
+STARTING PRICES
+Landing page: INR 5,999 once, for one focused landing page.
+Product page: INR 1,499 per additional custom product page on an existing configured store.
+Shopify store: INR 14,999 for store setup; the standard theme product template is included. Additional custom product layouts are scoped separately.
+WordPress website: INR 19,999+ for the listed core business-site scope.
+Care plan: INR 2,999/month. One-time fixes/changes: from INR 1,499.
+Platform subscriptions, domains/hosting, paid themes/apps and applicable taxes are separate. Final scope and timeline are agreed before work begins. The page presents 50% advance and 3 design revisions as proposed project terms.
+
+CONTENT NOTE
+Case-study outcomes, reviews, names and the 4.9 rating are labelled samples directly in the page. They are not verified HooksFly client results or endorsements. Replace them with approved real client data when available; do not present samples as genuine testimonials.
+
+VALIDATION
+Two focused regression tests passed. Unique IDs, section order, 4 hero previews, 6 reel designs, image/JS asset paths, embedded logos, nonclickable images, pricing distinctions and local anchors checked. Existing contact/reel JavaScript is unchanged. Actual desktop/mobile rendering and hover animation need Vercel Preview verification.
+
+No GitHub push or deployment was performed by the assistant.

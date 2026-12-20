@@ -1,37 +1,5 @@
-HOOKSFLY — LATEST WEBSITES + CREATIVES UPDATE
+Extract this ZIP first. In GitHub select lets-talk-update, open the OUTER Hooksfly-Latest-Vercel folder, and upload ONLY index.html to replace the existing index.html. Keep the filename exactly index.html, without (1), (5), etc. Commit and open the latest Vercel Preview.
 
-Extract ZIP first. Select lets-talk-update (or your active preview branch) on GitHub. Open the OUTER Hooksfly-Latest-Vercel folder, where website.html lives. Upload and replace these FOUR files:
-website.html
-website.css
-creatives.html
-creatives.js
+Creative service button now links to creatives.html instead of using data-enquire, which triggered the call popup. Footer service links also open their matching pages. Existing Lets Talk popup buttons remain intact. No CSS or JS upload is needed.
 
-Keep filenames exact, without (1) or (2). Do not upload the ZIP or an extra parent folder. Commit and check the newest Vercel Preview before merging into main. No new image upload or environment configuration is needed. Existing screenshot and video assets are reused; review portraits and video posters remain embedded.
-
-LATEST CHANGES
-- Both case-study sections follow the supplied screenshot structure: category, title, gradient result, short caption, Problem, What we did, and Before/After bars.
-- Each of the three cards per page is visibly marked Sample. These figures and scenarios are illustrative, not verified HooksFly client results. Replace them with approved real data before describing them as real client work.
-- No unrelated brand names or copied third-party results remain.
-
-WEBSITE PRICING
-Landing page: INR 8,000 for one landing page.
-Product page: INR 1,500 per additional product page on an existing configured store; store setup is separate.
-Shopify store: standard package INR 14,000 crossed out, offer INR 11,999; save INR 2,001. Includes 1 landing page + 3 product pages.
-WordPress website: standard package INR 18,000 crossed out, offer INR 15,000; save INR 3,000. Includes 1 landing page + 3 product pages.
-These package/reference prices are the rates you supplied. No prior-price history, offer expiry or countdown claim is added. Platform subscriptions, domain/hosting and paid apps/themes are separate from design scope unless agreed.
-
-RETAINED
-- Matching dark HooksFly navy/blue/purple theme.
-- Service switch beside Reviews in the existing navigation row.
-- Website and Creatives hero headings share font size and responsive layout; Creative hero retains three video previews.
-- Eleven videos autoplay muted and loop. Circular speaker icon toggles sound. Unmuting one mutes other videos without pausing them. A play fallback is provided when the browser blocks autoplay.
-- Four pricing cards keep water-fill hover and glow.
-- Six clearly labelled sample reviews with fictional AI Indian portraits on each page.
-- Website hero keeps four images and reel keeps all six unique designs, nonclickable.
-- Removed FAQ and below-website-pricing care/terms block remain removed.
-- Matching final CTA on both service pages and the existing Sumit phone popup.
-
-VALIDATION
-Seven automated checks passed, covering pricing, package contents, sample labels, comparison bars, portraits, sound toggle logic, muted autoplay, previous fixes, hero classes, shared final CTA, navigation and stylesheet cache versions. JavaScript syntax checked. Desktop/mobile rendering still needs Vercel Preview verification because no working browser binary is available here. No GitHub push or deployment performed.
-
-Optional: upload tests/website.test.js and run node --test tests/website.test.js from the website root.
+creatives.html must be in this same folder (from the latest Websites-Creatives ZIP). This patch is based on your fetched lets-talk-update commit 6d646b0. The assistant has not pushed or deployed it.

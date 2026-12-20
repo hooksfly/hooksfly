@@ -287,3 +287,39 @@
 @media(max-width:1120px){.ref-pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}.ref-result{font-size:35px}.ref-case-card{padding:23px}.ref-review-top{align-items:flex-start;flex-direction:column;gap:10px}.ref-case-card h3{min-height:57px}}
 @media(max-width:820px){.ref-case-grid,.ref-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ref-case-card:last-child{grid-column:1/-1}.ref-result{min-height:0;margin-bottom:10px}.ref-care-plan{grid-template-columns:1fr 1fr;gap:24px}.ref-care-plan>div:first-child{grid-column:1/-1}.ref-project-terms{grid-template-columns:1fr 1fr;gap:22px}.ref-review-top{flex-direction:row;align-items:center}}
 @media(max-width:560px){.ref-section{padding:52px 0}.web-page .ref-heading h2{font-size:33px}.web-page .ref-heading p{font-size:15px}.ref-case-grid,.ref-review-grid,.ref-pricing-grid{grid-template-columns:1fr}.ref-case-card:last-child{grid-column:auto}.ref-case-card{padding:25px}.web-page .ref-case-card h3{font-size:22px;min-height:0}.ref-result{font-size:40px}.ref-pricing .price-card{padding:29px 25px}.ref-pricing .price-value{font-size:40px}.web-page .ref-pricing .ref-price-billing{min-height:0}.ref-pricing .price-card h3{font-size:17px}.ref-pricing .price-card li{font-size:15px}.ref-care-plan{padding:23px;gap:20px}.ref-care-price strong{font-size:27px}.ref-project-terms strong{font-size:15px}.ref-project-terms span{font-size:12px}.ref-rating strong{font-size:35px}.ref-rating .ref-stars{font-size:16px}.ref-review-card{padding:25px}.ref-review-top{flex-direction:row;align-items:center}}
+
+/* One continuous HooksFly navy theme, scoped to the website services page. */
+.web-page{--web-bg:#090f1f;--web-surface:#0f1a30;--web-card:#101e38;--web-line:#293b5b;--web-text:#f3f6ff;--web-muted:#b5c3db;--ink:#f3f6ff;--muted:#b5c3db;color-scheme:dark;background:var(--web-bg);color:var(--web-text)}
+.web-page p{color:var(--web-muted)}
+.web-page .web-eyebrow{color:#b6a1ff}
+.web-page h1,.web-page h2{color:var(--web-text)}
+.web-page .site-header{background:#0c1629;border-bottom:1px solid var(--web-line);box-shadow:none}
+.web-page .header-brand .logo{background:#fff;border-radius:9px}
+.web-page .client-proof-label{color:var(--web-muted)}
+.web-page .web-section-nav{background:#0c1629f2;border-color:var(--web-line)}
+.web-page .web-section-nav a{color:#c3cfe5}
+.web-page .web-section-nav a:hover{color:#b6a1ff}
+.web-page .web-hero{background:radial-gradient(ellipse at 80% 40%,#18357440,transparent 65%)}
+.web-page .web-outline{background:transparent;color:#dce7ff;border-color:#5985f1}
+.web-page .web-outline:hover{background:#144dd5;color:#fff;border-color:#5985f1;box-shadow:0 8px 24px #1455e52b}
+.web-page .platform-signatures img{background:#f8faff;border-radius:7px;padding:7px 10px;box-sizing:content-box}
+.web-page .platform-signatures>span{background:var(--web-line)}
+.web-page .showcase-label,.web-page .hero-preview-caption{color:#a8b9d5}
+.web-page .hero-preview-card,.web-page .template-reel-card{background:var(--web-card);border-color:var(--web-line);box-shadow:0 14px 34px #0003}
+.web-page .browser-strip{background:#142440;border-color:var(--web-line)}
+.web-page .browser-strip i{background:#657a9c}
+.web-page .browser-strip>span{color:#b7c6df}
+.web-page .hero-preview-card figcaption strong,.web-page .template-reel-card figcaption strong{color:#edf3ff}
+.web-page .hero-preview-card figcaption span,.web-page .template-reel-card figcaption span{color:#adbed8}
+.web-page .hero-preview-shot,.web-page .template-reel-image{background:#111d33}
+.web-page .web-tint,.web-page .ref-section{background:var(--web-surface)}
+.web-page .ref-pricing{background:var(--web-bg)}
+.web-page .reel-controls p{color:var(--web-muted)}
+.web-page .web-final{background:radial-gradient(ellipse at 50% 100%,#173b744a,transparent 75%),var(--web-bg);border-top:1px solid var(--web-line)}
+.web-page footer{background:#0c1629;border-top:1px solid var(--web-line)}
+.web-page footer p,.web-page footer .founder span{color:#afbfda}
+.web-page dialog{background:var(--web-surface);color:var(--web-text);border:1px solid var(--web-line)}
+.web-page dialog p,.web-page #privacy p{color:var(--web-muted)}
+.web-page dialog .close{background:#213454;color:#f3f6ff}
+.web-page dialog .eyebrow{color:#b6a1ff}
+@media(max-width:480px){.web-page .platform-signatures{gap:12px}.web-page .platform-signatures img{max-width:110px;padding:6px 8px}}

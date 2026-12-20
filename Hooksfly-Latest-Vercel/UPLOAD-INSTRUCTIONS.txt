@@ -7,6 +7,8 @@ Upload website.html and website.css in place. Also upload the included tests/ fo
 No image upload, backend change or environment setting is needed. Existing six screenshot files stay under their verified assets/ paths.
 
 CHANGES
+- Entire website services page now uses a consistent HooksFly navy, blue and purple dark theme, including header, hero, reel, final CTA, footer and dialogs. Homepage styles are unchanged.
+- Bottom questions / FAQ section removed.
 - The entire Two platforms / One focus section is removed.
 - The A direction for your next website six-image reel now follows the hero, in the removed section's position.
 - 3 dark case-study cards match the supplied reference structure, including illustrative metrics and before/after bars.

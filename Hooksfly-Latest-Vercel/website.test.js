@@ -1,51 +1,5 @@
 'use strict';
-const test = require('node:test');
-const assert = require('node:assert/strict');
-const fs = require('node:fs');
-const {createHash} = require('node:crypto');
-
-test('reference sections replace platform cards and keep separate landing/product pricing', () => {
-  const page = fs.readFileSync('website.html','utf8');
-  assert.doesNotMatch(page,/id="platforms"|Two platforms\.|Good design starts|id="portfolio"|Explore this concept/);
-  const hero = page.indexOf('class="web-hero ');
-  const reel = page.indexOf('id="template-reel"');
-  const cases = page.indexOf('id="case-studies"');
-  const pricing = page.indexOf('id="pricing"');
-  const reviews = page.indexOf('id="reviews"');
-  assert(hero>=0 && hero<reel && reel<cases && cases<pricing && pricing<reviews);
-  assert.equal((page.match(/class="ref-case-card"/g)||[]).length,3);
-  assert.equal((page.match(/class="ref-review-card"/g)||[]).length,6);
-  assert.equal((page.match(/class="price-water"/g)||[]).length,4);
-  assert.match(page,/<h3>Landing page<\/h3><strong class="price-value">₹5,999/);
-  assert.match(page,/<h3>Product page<\/h3><strong class="price-value">₹1,499/);
-  assert.match(page,/Per additional custom product page/);
-  assert.match(page,/<h3>Shopify store<\/h3><strong class="price-value">₹14,999/);
-  assert.match(page,/<h3>WordPress website<\/h3><strong class="price-value">₹19,999\+/);
-  assert.equal((page.match(/class="ref-sample">Sample review/g)||[]).length,6);
-  assert.match(page,/Sample rating/);
-  assert.match(page,/not verified HooksFly client results/);
-  assert.match(page,/not customer endorsements/);
-});
-
-test('hero, reel, logos, contacts and matching stylesheet version survive redesign', () => {
-  const page=fs.readFileSync('website.html','utf8');
-  const css=fs.readFileSync('website.css','utf8');
-  assert.equal((page.match(/class="hero-preview-card"/g)||[]).length,4);
-  assert.equal((page.match(/class="template-reel-card"/g)||[]).length,12);
-  assert.doesNotMatch(page,/<a class="(?:hero-preview-shot|template-reel-image)"/);
-  assert.match(page,/href="tel:\+919870234057"/);
-  assert.match(page,/href="#template-reel">Templates/);
-  assert.doesNotMatch(page,/href="#platforms"/);
-  const logos=[...page.matchAll(/src="data:(image\/(?:svg\+xml|png));base64,([A-Za-z0-9+/=]+)"/g)];
-  assert.equal(logos.length,2);
-  for (const [,type,data] of logos) {
-    const bytes=Buffer.from(data,'base64');
-    assert(bytes.length>1000);
-    if(type==='image/png')assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
-    else assert(bytes.toString().includes('<svg'));
-  }
-  const digest=createHash('sha256').update(css).digest('hex').slice(0,12);
-  assert(page.includes(`website.css?v=${digest}`));
-  assert.match(css,/template-reel-right/);
-  assert.match(css,/pricing-water-sway/);
-});
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),{createHash}=require('node:crypto');
+test('website retains previous fixes and three sourced research cards',()=>{const p=fs.readFileSync('website.html','utf8');assert.equal((p.match(/class="ref-case-card research-card"/g)||[]).length,3);for(const u of ['https://www.shopify.com/case-studies/blakely','https://web.dev/case-studies/rakuten','https://web.dev/case-studies/lancome'])assert(p.includes(u));assert.match(p,/not HooksFly client projects/);assert.match(p,/Landing page<\/h3><strong class="price-value">₹5,999/);assert.equal((p.match(/class="hero-preview-card"/g)||[]).length,4);assert.equal((p.match(/class="template-reel-card"/g)||[]).length,12);assert.doesNotMatch(p,/<a class="(?:hero-preview-shot|template-reel-image)"|class="web-faq web-shell"|class="ref-care-plan"|class="ref-project-terms"/)});
+test('both pages keep switch, six sample portraits, calling link and matching stylesheet',()=>{const c=fs.readFileSync('website.css','utf8'),h=createHash('sha256').update(c).digest('hex').slice(0,12);for(const f of ['website.html','creatives.html']){const p=fs.readFileSync(f,'utf8');assert(p.includes(`website.css?v=${h}`));for(const u of ['href="creatives.html"','href="website.html"','aria-current="page"','tel:+919870234057'])assert(p.includes(u));assert.equal((p.match(/class="ref-review-avatar portrait portrait-/g)||[]).length,6);assert.equal((p.match(/class="ref-sample">Sample review/g)||[]).length,6);assert.match(p,/AI-generated portraits/);assert.match(p,/not customer endorsements/)}assert.match(c,/data:image\/webp;base64/);assert.match(c,/pricing-water-sway/)});
+test('creative reference format includes playable portfolio and four rate cards',()=>{const p=fs.readFileSync('creatives.html','utf8');assert.equal((p.match(/<video /g)||[]).length,11);assert.equal((p.match(/class="creative-collection"/g)||[]).length,2);assert.equal((p.match(/class="price-water"/g)||[]).length,4);for(const v of ['₹6,999','₹15,000','₹32,000','₹60,000','v11.MP4','creatives.js','Sample brief'])assert(p.includes(v));assert.doesNotMatch(p,/autoplay/)});

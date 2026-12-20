@@ -1,35 +1,37 @@
-HOOKSFLY — CASE STUDIES, PRICING & REVIEWS UPDATE
+HOOKSFLY — WEBSITES + CREATIVES UPDATE
 
-Extract this ZIP first. In GitHub select lets-talk-update (or your current website-preview branch), then open the OUTER Hooksfly-Latest-Vercel folder, where website.html lives.
+1. Extract this ZIP on your computer.
+2. GitHub: choose lets-talk-update (or your current preview branch).
+3. Open the OUTER Hooksfly-Latest-Vercel folder where website.html and index.html already live.
+4. Upload these FOUR files directly inside that folder:
+   website.html
+   website.css
+   creatives.html
+   creatives.js
+   Keep names exact. Do not upload the ZIP, a parent folder, or files named website (1).html.
+5. Commit to your preview branch. Open the latest Vercel Preview, then website.html.
+6. Test the Creatives / Websites switch at the top, video playback, contact popup and mobile layout before merging into main.
 
-Upload website.html and website.css in place. Also upload the included tests/ folder to replace its website.test.js if you maintain the automated tests. Keep the filenames exact: website.html and website.css, without (1), (2), etc. Commit to the update branch and check the latest Vercel Preview before merging into main.
+No new assets folder or image upload is needed. Six AI portraits are embedded in website.css; eleven video thumbnails are embedded in creatives.html. The video players reuse your existing assets/videos/v1.mp4 through v10.mp4 and v11.MP4. Existing six website screenshots and header avatars remain at their current assets/ paths.
 
-No image upload, backend change or environment setting is needed. Existing six screenshot files stay under their verified assets/ paths.
+Optional: upload tests/website.test.js to your tests folder. Run node --test tests/website.test.js from the website root.
 
-CHANGES
-- Removed the whole block below pricing cards: care plan, advance/revision/hosting/handover terms and its pricing footnote.
-- Header portraits now use four circular CSS windows without the white rectangle. Existing avatar asset is reused; no image upload needed.
-- Entire website services page now uses a consistent HooksFly navy, blue and purple dark theme, including header, hero, reel, final CTA, footer and dialogs. Homepage styles are unchanged.
-- Bottom questions / FAQ section removed.
-- The entire Two platforms / One focus section is removed.
-- The A direction for your next website six-image reel now follows the hero, in the removed section's position.
-- 3 dark case-study cards match the supplied reference structure, including illustrative metrics and before/after bars.
-- 4 dark pricing cards with glow, the blue water-fill hover, a highlighted Shopify card, care-plan strip and project terms.
-- 6 dark sample-review cards with initials, stars and a clearly labelled sample aggregate rating.
-- Hero retains 4 images; the reel shows all 6. Images remain nonclickable and do not open a page. Existing logo fixes, contact popup and phone link are retained.
+WHAT CHANGED
+- Matching Creatives / Websites page switch on both pages; this is real page navigation, not the enquiry popup.
+- Website case studies redesigned as three consistent numbered cards: challenge, approach, takeaway, reported metric and source link.
+- Published examples are Blakely (Shopify), Rakuten 24 (web.dev), and Lancome (web.dev). These are explicitly independent industry examples, not HooksFly projects.
+- New dark Creatives page follows your recording: three vertical hero previews, two side-by-side portfolio collections, three creative briefs, four pricing cards, a per-creative rate strip, six review cards and final contact CTA.
+- Creative package rates follow the supplied recording: Trial INR 6,999; Starter INR 15,000/month; Growth INR 32,000/month; Big INR 60,000/month. Single product creative INR 500; batch of 10 plus 5 statics INR 4,499. Scope and schedule must be confirmed before booking.
+- Six AI-generated fictional Indian portraits replace the review initials on BOTH pages. All review names, quotes, ratings and portraits remain clearly labelled as illustrative samples, not genuine client endorsements.
+- Video samples use native controls, no autoplay, lightweight posters and preload=none. Playing one video pauses other samples.
+- Existing dark theme, blue water-fill pricing hover, landing-page price INR 5,999, 4 hero website images, 6-image nonclickable reel, removed FAQ and removed below-website-pricing block are retained.
+- Homepage files, backend and environment settings are unchanged. The homepage can access Creatives via the service page switch; homepage buttons are not modified by this ZIP.
 
-STARTING PRICES
-Landing page: INR 5,999 once, for one focused landing page.
-Product page: INR 1,499 per additional custom product page on an existing configured store.
-Shopify store: INR 14,999 for store setup; the standard theme product template is included. Additional custom product layouts are scoped separately.
-WordPress website: INR 19,999+ for the listed core business-site scope.
-Care plan: INR 2,999/month. One-time fixes/changes: from INR 1,499.
-Platform subscriptions, domains/hosting, paid themes/apps and applicable taxes are separate. Final scope and timeline are agreed before work begins. The page presents 50% advance and 3 design revisions as proposed project terms.
-
-CONTENT NOTE
-Case-study outcomes, reviews, names and the 4.9 rating are labelled samples directly in the page. They are not verified HooksFly client results or endorsements. Replace them with approved real client data when available; do not present samples as genuine testimonials.
+SOURCES
+https://www.shopify.com/case-studies/blakely
+https://web.dev/case-studies/rakuten
+https://web.dev/case-studies/lancome
+The page paraphrases the published studies and links each publisher. Reported results belong to the cited brands and teams, not HooksFly, and are not a forecast for your project.
 
 VALIDATION
-Two focused regression tests passed. Unique IDs, section order, 4 hero previews, 6 reel designs, image/JS asset paths, embedded logos, nonclickable images, pricing distinctions and local anchors checked. Existing contact/reel JavaScript is unchanged. Actual desktop/mobile rendering and hover animation need Vercel Preview verification.
-
-No GitHub push or deployment was performed by the assistant.
+Three focused automated tests passed. JS syntax, unique HTML IDs, local anchors, image paths, all eleven video paths, source attribution, portrait coverage, pricing and stylesheet cache version checked. Browser rendering/playback could not be exercised in this environment because its browser binary is unavailable; check desktop/mobile Vercel Preview before merging. No GitHub push, merge or Vercel deployment was performed by the assistant.

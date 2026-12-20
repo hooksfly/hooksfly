@@ -8,7 +8,6 @@ const creativePlayers = [...document.querySelectorAll('.creative-video')].map(ca
 creativePlayers.forEach(({video, sound, fallback}, index) => {
   const syncSound = () => {
     const audible = !video.muted && video.volume > 0;
-    sound.textContent = audible ? 'Mute' : 'Unmute';
     sound.setAttribute('aria-pressed', String(audible));
     sound.setAttribute('aria-label', `${audible ? 'Mute' : 'Unmute'} creative ${String(index + 1).padStart(2, '0')}`);
     if (audible) creativePlayers.forEach(other => { if (other.video !== video) other.video.muted = true; });

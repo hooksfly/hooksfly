@@ -437,3 +437,15 @@
 .video-play-fallback{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);z-index:2;border:1px solid #ffffff99;border-radius:10px;background:#071a35e6;color:#fff;padding:10px;font:600 12px/1.4 Cabin,Arial,sans-serif;cursor:pointer}
 .video-play-fallback[hidden]{display:none}
 @media(max-width:760px){.web-page .web-section-nav>div{gap:18px;width:calc(100% - 24px)}.web-page .web-section-nav .service-switch{margin-left:8px}.web-page .web-section-nav .service-switch a{padding:7px 13px}.web-page .creative-hero,.web-page .web-hero{padding-block:34px 38px;gap:32px}.web-page .creative-hero-videos{justify-self:center;width:min(370px,100%)}.web-page .ref-section,.web-page .web-tint,.web-page .creative-portfolio{padding-block:35px}.web-page .ref-heading h2{font-size:30px}.web-page .research-card{padding:20px}.web-page .web-final{padding-block:38px}}
+
+/* Matching service heroes and icon-only sound controls. */
+.web-page :is(.web-hero,.creative-hero){grid-template-columns:1.05fr 1fr;gap:42px;padding-block:42px 48px}
+.web-page :is(.web-hero,.creative-hero) h1{font-size:clamp(40px,4.3vw,59px);line-height:1.11;font-weight:700;letter-spacing:-1.3px;margin:0 0 24px}
+.web-page .creative-hero-videos{width:100%;max-width:470px;justify-self:end}
+.web-page .video-sound-toggle{display:grid;place-items:center;width:36px;height:36px;min-height:36px;padding:0;border-radius:50%}
+.video-sound-toggle .speaker-on{display:none}
+.video-sound-toggle[aria-pressed="true"] .speaker-on{display:inline}
+.video-sound-toggle[aria-pressed="true"] .speaker-off{display:none}
+@media(max-width:1000px){.web-page :is(.web-hero,.creative-hero) h1{font-size:45px}.web-page :is(.web-hero,.creative-hero){gap:30px}}
+@media(max-width:760px){.web-page :is(.web-hero,.creative-hero){grid-template-columns:1fr;padding-block:34px 38px;gap:32px}.web-page :is(.web-hero,.creative-hero) h1{font-size:clamp(38px,7.5vw,54px);max-width:650px}.web-page .creative-hero-videos{justify-self:center;width:min(470px,100%)}}
+@media(max-width:480px){.web-page :is(.web-hero,.creative-hero) h1{font-size:39px;letter-spacing:-.8px}}

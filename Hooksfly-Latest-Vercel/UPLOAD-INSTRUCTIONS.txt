@@ -1,0 +1,5 @@
+Extract this ZIP first. In GitHub select lets-talk-update, open the OUTER Hooksfly-Latest-Vercel folder, and upload ONLY index.html to replace the existing index.html. Keep the filename exactly index.html, without (1), (5), etc. Commit and open the latest Vercel Preview.
+
+Creative service button now links to creatives.html instead of using data-enquire, which triggered the call popup. Footer service links also open their matching pages. Existing Lets Talk popup buttons remain intact. No CSS or JS upload is needed.
+
+creatives.html must be in this same folder (from the latest Websites-Creatives ZIP). This patch is based on your fetched lets-talk-update commit 6d646b0. The assistant has not pushed or deployed it.

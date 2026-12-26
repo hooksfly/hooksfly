@@ -77,5 +77,27 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/website.html",
+      "destination": "/#web",
+      "permanent": false
+    },
+    {
+      "source": "/website",
+      "destination": "/#web",
+      "permanent": false
+    },
+    {
+      "source": "/creatives.html",
+      "destination": "/#creative",
+      "permanent": false
+    },
+    {
+      "source": "/creatives",
+      "destination": "/#creative",
+      "permanent": false
+    }
   ]
 }

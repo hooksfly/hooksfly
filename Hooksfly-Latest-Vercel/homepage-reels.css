@@ -36,3 +36,12 @@
 @media(max-width:760px){.homepage-work{margin-top:25px}.work-reel-section+.work-reel-section{margin-top:30px}.work-reel-heading{gap:12px;margin-bottom:16px;min-height:46px}.work-reel-heading .service-choice{min-width:0;min-height:45px;padding:11px 23px;font-size:16px}.reel-controls{gap:6px}.reel-controls button{width:44px;height:44px;min-height:44px}.work-reel-group{gap:12px;padding-right:12px}.reel-video-card{flex-basis:clamp(148px,42vw,180px);width:clamp(148px,42vw,180px);border-radius:13px}.reel-website-card{flex-basis:clamp(260px,82vw,420px);width:clamp(260px,82vw,420px)}.work-reel-viewport{padding:5px 0 18px}.reel-website-card figcaption{padding:12px;align-items:flex-start;flex-direction:column;gap:4px}.reel-website-card figcaption strong{font-size:14px}.reel-website-card figcaption span{font-size:11px;text-align:left;max-width:none}.reel-sound{width:44px;height:44px;top:8px;right:8px}.template-context{font-size:11px!important;max-width:300px}.work-reel-section{scroll-margin-top:120px}}
 @media(max-width:360px){.work-reel-heading .service-choice{font-size:15px;padding:10px 18px}.reel-controls{gap:5px}.contact-content .contact-invite{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.work-reel-group[aria-hidden="true"]{display:none}.reel-motion-toggle{display:none!important}}
+
+/* Keep each service title at the true centre, independently of the reel controls. */
+.work-reel-heading{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;justify-content:normal;gap:16px}
+.work-reel-heading h3{grid-column:2;justify-self:center;text-align:center}
+.work-reel-heading .reel-controls{grid-column:3;justify-self:end}
+.work-reel-heading .service-choice{min-width:190px;min-height:50px;padding:13px 30px;background:var(--gradient,linear-gradient(110deg,#0877ff,#9827ff));color:#fff;border:1px solid #6c58ee;border-radius:13px;box-shadow:0 8px 22px #5f4de52b;font-size:17px;font-weight:600;letter-spacing:.1px}
+.work-reel-heading .service-choice::before{background:linear-gradient(110deg,#1667e9,#7d24df)}
+.work-reel-heading .service-choice:hover,.work-reel-heading .service-choice:focus-visible{color:#fff;box-shadow:0 10px 26px #5f4de53d}
+@media(max-width:760px){.work-reel-heading{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;margin-bottom:18px}.work-reel-heading h3{width:auto;align-self:center}.work-reel-heading .reel-controls{align-self:center;justify-content:center}.work-reel-heading .service-choice{min-width:180px;min-height:48px;padding:12px 28px;font-size:16px}}

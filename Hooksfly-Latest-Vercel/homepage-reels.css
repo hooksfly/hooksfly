@@ -45,3 +45,6 @@
 .work-reel-heading .service-choice::before{background:linear-gradient(110deg,#1667e9,#7d24df)}
 .work-reel-heading .service-choice:hover,.work-reel-heading .service-choice:focus-visible{color:#fff;box-shadow:0 10px 26px #5f4de53d}
 @media(max-width:760px){.work-reel-heading{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;margin-bottom:18px}.work-reel-heading h3{width:auto;align-self:center}.work-reel-heading .reel-controls{align-self:center;justify-content:center}.work-reel-heading .service-choice{min-width:180px;min-height:48px;padding:12px 28px;font-size:16px}}
+
+/* Keep the existing contact title on one line at every screen size. */
+#enquiry.contact-dialog .contact-content h2{white-space:nowrap;font-size:clamp(16px,4.2vw,24px);line-height:1.25;letter-spacing:-.25px}
